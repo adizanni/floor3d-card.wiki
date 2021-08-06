@@ -1,4 +1,4 @@
-# Step by step guide to add a floor 3D model card to a Lovelace view
+# Part 1: Build Your Model
 
 ## Pre-requisite 
 
