@@ -1,4 +1,4 @@
-# Part 1: Build Your Card
+# Part 2: Build Your Card
 
 ## Pre-requisite 
 
